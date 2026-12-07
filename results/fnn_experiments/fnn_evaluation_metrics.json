@@ -1,0 +1,7 @@
+{
+    "accuracy":0.8144515099,
+    "macro_f1":0.5097714689,
+    "weighted_f1":0.7859405961,
+    "training_time_minutes":686.7933964729,
+    "epochs_completed":100.0
+}

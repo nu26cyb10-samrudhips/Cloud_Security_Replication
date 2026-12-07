@@ -1,0 +1,7 @@
+{
+  "demo_user": {
+    "salt": "10811cc5ed0641030219daa2a93421eb",
+    "password_hash": "a3326909cb67d45f4ce5787768cfe7c8c32453868a65ca80f8c7fd331791e2c7e06a172f0777310af1442beeee51fb92bf42cc28f4037a8306438733e3842881",
+    "totp_secret": "VU77U7T7DJB26RUOY747ZXQR5L6TGFP6"
+  }
+}
