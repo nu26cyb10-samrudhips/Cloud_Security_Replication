@@ -19,3 +19,5 @@ Thumbs.db
 
 # Logs and temporary files
 *.log
+
+notebooks/ensemble_results/rf_gb_ensemble.pkl
